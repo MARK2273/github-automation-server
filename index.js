@@ -155,3 +155,5 @@ app.listen(PORT, () => {
     console.log(`Webhook URL is https://YourServerURL/github-webhook`);
     console.log(`Whitelisted branches (Regex): ${WHITELISTED_BRANCHES.join('|')}`);
 });
+
+module.exports = app;
