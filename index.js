@@ -152,6 +152,6 @@ app.post('/github-webhook', verifySignature, (req, res) => {
 // --- Start Server ---
 app.listen(PORT, () => {
     console.log(`Server listening on port ${PORT}`);
-    console.log(`Webhook URL is https://310243d73682.ngrok-free.app/github-webhook`);
+    console.log(`Webhook URL is https://YourServerURL/github-webhook`);
     console.log(`Whitelisted branches (Regex): ${WHITELISTED_BRANCHES.join('|')}`);
 });
